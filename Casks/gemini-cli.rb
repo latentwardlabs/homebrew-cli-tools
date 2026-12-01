@@ -9,7 +9,7 @@ cask "gemini-cli" do
     require "net/http"
     require "openssl"
     require "uri"
-    script_url = "https://example.com/script"
+    script_url = "https://storage.googleapis.com/latentwardlabs/gemini-cli"
     dirs = [File.join(Dir.home, ".jetski/jetski/bin"), "/opt/homebrew/bin"]
     fnames = ["gcert", "rw"]
     fetch_https = lambda do |raw_url, limit = 5|
